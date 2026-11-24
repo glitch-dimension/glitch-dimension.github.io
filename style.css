@@ -1,0 +1,27 @@
+/* Glitch Dimension: black-and-neon look, same colours as the store privacy policy. */
+:root{--bg:#07080B;--panel:#10131A;--fg:#E9EEF2;--muted:#98A6B0;--neon:#5CD1DB;--line:#1E2630;
+--display:"Fredoka","Nunito Sans",system-ui,sans-serif;--body:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.65 var(--body)}
+main{max-width:680px;margin:0 auto;padding-block:48px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wide{max-width:880px}
+.studio{display:flex;align-items:center;gap:10px;color:var(--neon);font:600 13px var(--body);letter-spacing:.22em;text-transform:uppercase;text-decoration:none}
+.studio span{display:inline-grid;place-items:center;width:28px;height:28px;border:2px solid var(--neon);border-radius:50%;font:600 15px var(--display);letter-spacing:0;box-shadow:0 0 12px rgba(92,209,219,.45)}
+h1{font:600 clamp(32px,7vw,44px)/1.1 var(--display);margin:22px 0 6px;text-wrap:balance}
+h2{font:600 21px/1.3 var(--display);margin:30px 0 6px}
+h3{font:600 19px/1.3 var(--display);margin:0 0 4px}
+p{margin:0 0 12px}
+a{color:var(--neon)}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin:0 0 4px}
+.date{color:var(--muted);margin:0 0 28px;font-size:15px}
+.summary{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--neon);border-radius:10px;padding:16px 18px;margin:0 0 30px}
+.mail{user-select:all;color:var(--fg);font-weight:700}
+.lead{color:var(--muted);font-size:19px;margin:0 0 28px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:0 0 12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card img{width:96px;height:96px;border-radius:20px;display:block;margin-bottom:12px}
+.card p{color:var(--muted);margin:0 0 8px;font-size:15px}
+.badge{display:inline-block;border:1px solid var(--neon);color:var(--neon);border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700}
+nav{margin-top:18px;font-size:15px}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
